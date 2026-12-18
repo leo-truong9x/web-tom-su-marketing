@@ -7,5 +7,4 @@ pages_build_output_dir = "public"
 [[d1_databases]]
 binding = "DB"
 database_name = "tomsu-db"
-# Thay bằng database_id in ra từ `wrangler d1 create tomsu-db` (không phải bí mật).
-database_id = "THAY_BANG_DATABASE_ID"
+database_id = "11d2c9c1-d019-417a-89d2-6c1a9a30b255"
