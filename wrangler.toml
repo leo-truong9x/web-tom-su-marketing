@@ -1,0 +1,11 @@
+# Không khai báo [vars]: mọi cấu hình (HOTLINE, TELEGRAM_*, SMS_*...) đặt bằng secret.
+# Với dự án có wrangler.toml, biến plaintext trên Dashboard bị khoá nên chỉ dùng secret.
+name = "tom-su-kim-cuong"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tomsu-db"
+# Thay bằng database_id in ra từ `wrangler d1 create tomsu-db` (không phải bí mật).
+database_id = "THAY_BANG_DATABASE_ID"
